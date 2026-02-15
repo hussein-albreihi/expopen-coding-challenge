@@ -1,0 +1,9 @@
+node_modules/
+cypress/videos
+cypress/plugins
+cypress/screenshots
+cypress/support
+
+app-express/dist/
+
+.idea
